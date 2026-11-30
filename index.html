@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مغایرت‌سنج مالی | مغایرت‌سنجی صورت‌حساب‌های مالی</title>
+<meta name="description" content="سامانهٔ مغایرت‌سنجی صورت‌حساب‌های مالی با پردازش محلی.">
+<meta name="theme-color" content="#f6f8fc">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; frame-src 'self'; worker-src 'self'; child-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" data-home-link aria-label="بازگشت به صفحهٔ اصلی مغایرت‌سنج مالی">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 19V11"></path>
+          <path d="M9.3 19V7"></path>
+          <path d="M14.7 19v-5"></path>
+          <path d="M20 19V4"></path>
+          <path d="m4 7 5-3 5 4 6-5"></path>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">مغایرت‌سنج مالی</span>
+        <span class="brand-sub">داشبورد گزارش‌های مالی</span>
+      </span>
+    </a>
+
+    <nav class="header-nav" aria-label="ناوبری اصلی">
+      <a href="#upload">آپلود فایل</a>
+      <a href="#guide">قالب CSV</a>
+      <a href="#about">دربارهٔ ما</a>
+    </nav>
+
+    <div class="header-controls">
+      <button id="themeToggle" type="button" class="theme-toggle" aria-label="تغییر به حالت تیره" aria-pressed="false" title="تغییر به حالت تیره">
+        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2"></path>
+          <path d="M12 20v2"></path>
+          <path d="m4.93 4.93 1.41 1.41"></path>
+          <path d="m17.66 17.66 1.41 1.41"></path>
+          <path d="M2 12h2"></path>
+          <path d="M20 12h2"></path>
+          <path d="m6.34 17.66-1.41 1.41"></path>
+          <path d="m19.07 4.93-1.41 1.41"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============================ HOME ============================ -->
+  <section id="homeView" class="view home-view" aria-labelledby="homeTitle">
+    <div class="container">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            سامانهٔ مغایرت‌سنجی صورت‌حساب‌های مالی
+          </span>
+          <h1 id="homeTitle">صورتحساب‌ها را آپلود کنید،<br><span class="accent-text">مغایرت مالی را ببینید.</span></h1>
+          <p class="lead">
+            فایل CSV هر منبع را جداگانه انتخاب کنید. ساختار فایل‌های فعال به‌صورت خودکار و محلی بررسی می‌شود.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#upload">
+              انتخاب فایل‌ها
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg>
+            </a>
+            <a class="btn btn-ghost" href="#guide">راهنمای قالب CSV</a>
+          </div>
+
+          <div class="hero-stats" aria-label="آمار کوتاه">
+            <div class="hero-stat">
+              <span class="stat-value">۳</span>
+              <span class="stat-label">نوع فایل ورودی</span>
+            </div>
+            <div class="hero-stat">
+              <span class="stat-value">۳</span>
+              <span class="stat-label">گزینهٔ مغایرت‌گیری</span>
+            </div>
+            <div class="hero-stat">
+              <span class="stat-value">۱۰۰٪</span>
+              <span class="stat-label">محلی و خصوصی</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-preview" aria-hidden="true">
+          <div class="preview-window">
+            <div class="preview-topbar">
+              <span class="preview-dots"><i></i><i></i><i></i></span>
+              <span class="preview-topbar-title">نمای کلی گزارش</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-kpis">
+                <div class="preview-kpi">
+                  <span class="preview-kpi-label">مجموع صورتحساب</span>
+                  <span class="preview-kpi-value">۱۲٬۴۵۰</span>
+                  <span class="preview-kpi-unit">میلیارد ریال</span>
+                </div>
+                <div class="preview-kpi">
+                  <span class="preview-kpi-label">مالیات بر ارزش افزوده</span>
+                  <span class="preview-kpi-value">۹۸۰</span>
+                  <span class="preview-kpi-unit">میلیارد ریال</span>
+                </div>
+                <div class="preview-kpi">
+                  <span class="preview-kpi-label">مغایرت‌های باز</span>
+                  <span class="preview-kpi-value preview-warn">۲۴</span>
+                  <span class="preview-kpi-unit">مورد</span>
+                </div>
+              </div>
+              <div class="preview-chart">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="preview-rows">
+                <div class="preview-row">
+                  <span class="preview-pill good">مطابق</span>
+                  <span>۱۰۳٬۶۷۱ صورتحساب بررسی شد</span>
+                </div>
+                <div class="preview-row">
+                  <span class="preview-pill warn">اختلاف مبلغ</span>
+                  <span>ردیف‌های نیازمند بررسی</span>
+                </div>
+                <div class="preview-row">
+                  <span class="preview-pill info">در انتظار ثبت</span>
+                  <span>اظهارنامه‌های تکمیل‌نشده</span>
+                </div>
+              </div>
+              <div class="preview-caption">نمای کلی داشبورد</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Independent input sources; names and source state come from Phase 1. -->
+      <section id="upload" class="upload-section" aria-labelledby="uploadTitle">
+        <div class="section-head">
+          <span class="section-kicker">فایل‌های ورودی</span>
+          <h2 id="uploadTitle" class="section-title">سه منبع، سه ورودی مستقل</h2>
+          <p class="section-desc">با انتخاب فایل CSV، بررسی ساختار آن بلافاصله آغاز می‌شود. نتیجه، خطاها و هشدارها زیر همان ورودی نمایش داده می‌شوند.</p>
+        </div>
+        <div id="sourceInputs" class="source-grid"></div>
+        <template id="sourceTemplate">
+          <article class="upload-card source-card">
+            <div class="card-heading">
+              <span class="source-badge" data-coming-soon hidden>به‌زودی</span>
+              <h3></h3>
+            </div>
+            <a class="source-association" data-association hidden>ورودی گزینه‌های مغایرت‌گیری</a>
+            <div class="source-controls">
+              <button type="button" class="btn btn-primary" data-pick>انتخاب فایل CSV</button>
+              <input type="file" accept=".csv" hidden>
+              <button type="button" class="btn btn-ghost btn-sm" data-remove hidden>حذف فایل</button>
+            </div>
+            <div class="source-file" aria-live="polite" aria-atomic="true">
+              <span class="source-file-label">فایل انتخاب‌شده</span>
+              <bdi data-filename>فایلی انتخاب نشده است.</bdi>
+            </div>
+            <p class="source-status" data-status role="status">
+              <span class="validation-spinner" data-loading hidden aria-hidden="true"></span>
+              <span class="validation-icon" data-status-icon hidden aria-hidden="true"></span>
+              <span data-status-message></span>
+            </p>
+            <div class="validation-details" aria-live="polite" aria-atomic="true">
+              <p class="validation-queue-note" data-queue-note hidden>در صف بررسی؛ اکنون فایل دیگری بررسی می‌شود.</p>
+              <ul class="validation-errors" data-errors hidden aria-label="خطاهای ساختار فایل"></ul>
+              <ul class="validation-warnings" data-warnings hidden aria-label="هشدارهای ساختار فایل"></ul>
+            </div>
+          </article>
+        </template>
+      </section>
+
+      <section id="reconciliations" class="reconciliation-section" aria-labelledby="reconciliationTitle">
+        <div class="section-head">
+          <span class="section-kicker">گزینه‌های مغایرت‌گیری</span>
+          <h2 id="reconciliationTitle" class="section-title">دو منبع برای هر مقایسه</h2>
+          <p class="section-desc">هر گزینه فقط به دو ورودی مشخص‌شده نیاز دارد.</p>
+        </div>
+        <div class="reconciliation-grid">
+          <article id="provider-taxpayer" class="reconciliation-card reconciliation-primary" aria-labelledby="provider-taxpayer-title">
+            <span class="source-badge">گزینهٔ اول</span>
+            <h3 id="provider-taxpayer-title">مغایرت‌گیری خروجی سازمان معتمد مالیاتی و سامانه مؤدیان</h3>
+            <p class="required-label">فایل‌های مورد نیاز</p>
+            <ul class="required-sources" data-required-sources></ul>
+            <p class="source-status" data-reconciliation-status role="status">در انتظار انتخاب فایل‌ها؛ نمایش داشبورد هنوز فعال نیست.</p>
+            <button type="button" class="btn btn-primary" disabled>نمایش داشبورد</button>
+          </article>
+          <article id="provider-accounting" class="reconciliation-card" aria-labelledby="provider-accounting-title">
+            <span class="source-badge">گزینهٔ دوم</span>
+            <h3 id="provider-accounting-title">مغایرت‌گیری خروجی سازمان معتمد مالیاتی و نرم‌افزار حسابداری</h3>
+            <p class="required-label">فایل‌های مورد نیاز</p>
+            <ul class="required-sources" data-required-sources></ul>
+            <p class="source-status" data-reconciliation-status role="status">در انتظار انتخاب فایل‌ها؛ نمایش داشبورد هنوز فعال نیست.</p>
+            <button type="button" class="btn btn-primary" disabled>نمایش داشبورد</button>
+          </article>
+          <article id="accounting-taxpayer" class="reconciliation-card" aria-labelledby="accounting-taxpayer-title">
+            <span class="source-badge">گزینهٔ سوم</span>
+            <h3 id="accounting-taxpayer-title">مغایرت‌گیری خروجی نرم‌افزار حسابداری و سامانه مؤدیان</h3>
+            <p class="required-label">فایل‌های مورد نیاز</p>
+            <ul class="required-sources" data-required-sources></ul>
+            <p class="source-status" data-reconciliation-status role="status">در انتظار انتخاب فایل‌ها؛ نمایش داشبورد هنوز فعال نیست.</p>
+            <button type="button" class="btn btn-primary" disabled>نمایش داشبورد</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="guide" class="guide-section" aria-labelledby="guideTitle">
+        <div class="guide-banner">
+          <div class="guide-banner-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <path d="M14 2v6h6"></path>
+              <path d="M8 13h8"></path>
+              <path d="M8 17h5"></path>
+            </svg>
+          </div>
+          <div class="section-head">
+            <span class="section-kicker">راهنما</span>
+            <h2 id="guideTitle" class="section-title">انتخاب فایل CSV</h2>
+            <p class="section-desc">برای هر منبع، یک فایل جداگانه انتخاب کنید. با «تغییر فایل CSV» می‌توانید آن را جایگزین کنید یا با «حذف فایل» انتخاب همان منبع را پاک کنید.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about-section" aria-labelledby="aboutTitle">
+        <div class="section-head">
+          <span class="section-kicker">دربارهٔ ما</span>
+          <h2 id="aboutTitle" class="section-title">مغایرت‌سنج مالی</h2>
+        </div>
+        <div class="about-card">
+          <div class="about-block about-intro">
+            <span class="about-block-icon about-icon-brand" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19V11"></path>
+                <path d="M9.3 19V7"></path>
+                <path d="M14.7 19v-5"></path>
+                <path d="M20 19V4"></path>
+                <path d="m4 7 5-3 5 4 6-5"></path>
+              </svg>
+            </span>
+            <p>مغایرت‌سنج مالی یک ابزار محلی و خصوصی برای بررسی و مغایرت‌سنجی گزارش‌های مالی است. ما به کسب‌وکارها کمک می‌کنیم خروجی‌های دریافتی از سامانهٔ مؤدیان، نرم‌افزارهای حسابداری و سازمان‌های معتمد مالیاتی را به‌سرعت مقایسه و تطبیق دهند.</p>
+          </div>
+
+          <div class="about-block about-mission">
+            <div class="about-block-head">
+              <span class="about-block-icon about-icon-teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <circle cx="12" cy="12" r="5"></circle>
+                  <circle cx="12" cy="12" r="1.5"></circle>
+                </svg>
+              </span>
+              <h3>ماموریت ما</h3>
+            </div>
+            <p>ارائهٔ راهکاری برای رفع مغایرت‌های مالی بین سامانه‌های مختلف، بدون نگرانی از امنیت داده‌ها. تمام پردازش‌ها مستقیماً در سرور شما انجام می‌شود و هیچ داده‌ای به هیچ سروری ارسال نمی‌شود.</p>
+          </div>
+
+          <div class="about-block about-features">
+            <div class="about-block-head">
+              <span class="about-block-icon about-icon-indigo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 3 9 4.5-9 4.5-9-4.5Z"></path>
+                  <path d="m3 12 9 4.5 9-4.5"></path>
+                  <path d="m3 16.5 9 4.5 9-4.5"></path>
+                </svg>
+              </span>
+              <h3>ویژگی‌های کلیدی</h3>
+            </div>
+            <ul>
+              <li><strong>پردازش کاملاً محلی:</strong> فایل‌های شما هرگز از سرور محلی شما خارج نمی‌شوند.</li>
+              <li><strong>مغایرت‌سنجی سه‌جانبه:</strong> مقایسهٔ خروجی سامانهٔ مؤدیان، دفاتر و سازمان معتمد مالیاتی.</li>
+              <li><strong>اعتبارسنجی خودکار ستون‌ها:</strong> شناسایی خودکار ستون‌های ضروری و هشدار در صورت فقدان آن‌ها.</li>
+            </ul>
+          </div>
+
+          <div class="about-block about-principles">
+            <div class="about-block-head">
+              <span class="about-block-icon about-icon-amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </span>
+              <h3>اصول ما</h3>
+            </div>
+            <p>ما معتقدیم داده‌های مالی از مهم‌ترین دارایی‌های هر کسب‌وکار هستند. بنابراین طراحی ما بر سه اصل استوار است: حریم خصوصی مطلق، شفافیت در پردازش و سادگی در استفاده.</p>
+          </div>
+
+          <div class="about-contacts" aria-label="اطلاعات تماس">
+            <div class="about-contact-card">
+              <span class="contact-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="3"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </span>
+              <p><strong>مبین ناجی</strong><a href="mailto:pnajimobin@gmail.com">pnajimobin@gmail.com</a></p>
+            </div>
+            <div class="about-contact-card">
+              <span class="contact-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="3"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </span>
+              <p><strong>بابک ایامی</strong><a href="mailto:babak.ayami@gmail.com">babak.ayami@gmail.com</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+  <section id="dashboardView" class="view dashboard-view" aria-labelledby="dashboardTitle" hidden>
+    <div class="dashboard-bar">
+      <div class="dashboard-file">
+        <div class="dashboard-file-text">
+          <span id="dashboardLoadStatus" class="dashboard-file-top" role="status"></span>
+          <h2 id="dashboardTitle" class="dashboard-file-name"></h2>
+        </div>
+      </div>
+      <div class="dashboard-actions">
+        <button id="dashboardBack" type="button" class="btn btn-ghost btn-sm">بازگشت به فایل‌ها</button>
+      </div>
+    </div>
+    <div class="dashboard-frame-wrap" aria-busy="false">
+      <iframe id="dashboardFrame" class="dashboard-frame" title="داشبورد" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark brand-mark-sm" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 19V11"></path>
+          <path d="M9.3 19V7"></path>
+          <path d="M14.7 19v-5"></path>
+          <path d="M20 19V4"></path>
+          <path d="m4 7 5-3 5 4 6-5"></path>
+        </svg>
+      </span>
+      <div>
+        <strong>مغایرت‌سنج مالی</strong>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<noscript>
+  <div class="noscript">برای استفاده از این سایت، جاوااسکریپت را در مرورگر خود فعال کنید.</div>
+</noscript>
+
+<script src="assets/schema-validator.js"></script>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
